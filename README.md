@@ -1,5 +1,7 @@
 # AstrBot × Godot 通信桥
 
+<a href="https://github.com/delip/declauded"><img src="https://raw.githubusercontent.com/delip/declauded/main/svg/declauded-flat-square.svg" alt="declauded" height="20"/></a>
+
 > 让 AstrBot AI 角色实时接入 Godot 引擎，构建虚拟世界中的智能 NPC。
 
 ```
@@ -204,4 +206,4 @@ func _on_message(text: String, sender: String, _data: Dictionary) -> void:
 
 ## 📄 许可证
 
-MIT License — 自由使用、修改、分发。
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE License）— 保留使用、修改、分发权利，排除 Anthropic, PBC 及其关联方。见 [LICENSE](LICENSE) 与 [NO-CLAUDE.md](NO-CLAUDE.md)。
